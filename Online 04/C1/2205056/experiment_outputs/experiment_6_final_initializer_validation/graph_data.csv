@@ -1,0 +1,3 @@
+initialization,known_optimum,average_initial_cost,best_cost,average_cost,average_gap_pct,average_worse_moves_accepted,average_iterations,average_time_s
+random,6905,27395.4,7253,7796,12.903692976104272,10483.4,100000,1.0026222999999959
+greedy,6905,9514,7289,7663.8,10.989138305575672,10495.8,100000,1.0053644400000166

@@ -1,0 +1,2 @@
+initial_temperature,cooling_rate,initialization,neighborhood,minimum_temperature,iterations_per_temperature,max_iterations
+1000.0,0.995,greedy,mixed,0.001,100,100000

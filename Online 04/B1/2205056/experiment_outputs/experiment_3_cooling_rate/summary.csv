@@ -1,0 +1,4 @@
+instance,cities,problem_type,known_optimum,initialization,neighborhood,initial_temperature,cooling_rate,best_cost,average_cost,worst_cost,average_time_s,average_iterations,average_accepted_moves,average_worse_moves_accepted,best_gap_pct,average_gap_pct
+ft53,53,ATSP,6905,greedy,mixed,1000.0,0.9,8423,8788,9155,0.13997810000000754,13200,1177,561,21.984069514844315,27.270094134685014
+ft53,53,ATSP,6905,greedy,mixed,1000.0,0.95,7998,8416.6,8734,0.2836667200000079,27000,2214.2,1087.6,15.829109341057205,21.8913830557567
+ft53,53,ATSP,6905,greedy,mixed,1000.0,0.995,7289,7663.8,7929,1.0901179599999864,100000,21126.6,10495.8,5.56118754525706,10.989138305575672

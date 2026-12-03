@@ -1,0 +1,3 @@
+instance,cities,problem_type,known_optimum,initialization,neighborhood,average_initial_cost,best_cost,average_cost,worst_cost,average_time_s,average_iterations,average_accepted_moves,average_worse_moves_accepted,best_gap_pct,average_gap_pct
+ft53,53,ATSP,6905,random,two_opt,27395.4,9756,10264.4,10660,1.6329649600000038,100000,16108.6,7986.2,41.288921071687184,48.651701665459804
+ft53,53,ATSP,6905,greedy,two_opt,9514,9514,9514,9514,1.0915011599999958,100000,15940.8,7963.8,37.78421433743664,37.78421433743664
